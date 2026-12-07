@@ -1,0 +1,8 @@
+# Build output
+*.exe
+*.o
+
+# Files the program creates at run time
+config.txt
+log.txt
+rapport_journalier.txt
